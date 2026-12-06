@@ -9,11 +9,6 @@ function p = parametros(numero_grupo)
   end
 
   p.numero_grupo = numero_grupo;
-  p.tau = 6;              % torque aplicado [N.m]
-  p.b = 1.2;              % coeficiente de atrito viscoso [N.m.s/rad]
-  p.J = 4 + 0.5*numero_grupo; % momento de inercia [kg.m^2]
-  p.omega0 = 0;           % velocidade angular inicial [rad/s]
-  p.t0 = 0;
-  p.tf = 12;
-  p.passos = [2, 0.5];
+  p.tau = 6; p.b = 1.2; p.J = 4 + 0.5*numero_grupo;
+  p.omega0 = 0; p.t0 = 0; p.tf = 12; p.passos = [2, 0.5];
 end

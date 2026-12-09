@@ -16,7 +16,8 @@ malhas = cell(1, numel(p.passos));
 for m = 1:numel(p.passos)
   h = p.passos(m);
   if usar_rk4_externo
-    [t, w] = rk4(p, h);
+    f = @(t, w) (p.tau - p.b * w) / p.J;
+    [t, w] = rk4(f, p.t0, p.tf, p.omega0, h);
   else
     t = p.t0:h:p.tf;
     w = zeros(size(t));

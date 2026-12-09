@@ -1,0 +1,25 @@
+MÉTODOS COMPUTACIONAIS | GRUPO 7
+1 / 3
+Dinâmica de um motor CC
+Etapa 1 Resolução numérica da EDO
+Grupo 7 • J = 4,0 + 0,5 × 7 = 7,5 kg·m². Torque τ = 6 N·m e atrito viscoso b = 1,2 N·m·s/rad.
+Condição inicial ω(0) = 0; intervalo de 0 a 12 s.
+Modelo: dω/dt = 0,8 − 0,16ω. Solução analítica: ω(t) = 5(1 − e⁻⁰·¹⁶ᵗ). Valor de referência: ω(12) =
+4,26696519 rad/s.
+Tabela 1 Velocidade final e erro relativo percentual
+Método ω(12) [rad/s]
+h = 2 s
+Erro [%]
+h = 2 s
+ω(12) [rad/s]
+h = 0,5 s
+Erro [%]
+h = 0,5 s
+Euler 4,50566259 5,594079 4,32410714 1,339171
+Heun 4,23583507 0,729561 4,26536925 0,037402
+Ponto Médio 4,23583507 0,729561 4,26536925 0,037402
+RK3 4,26944725 0,058169 4,26699720 0,000750
+RK4 4,26680445 0,003767 4,26696468 0,000012
+Erro relativo (%) = 100 × |valor numérico − valor exato| / |valor exato|.
+Figura 1 Velocidade angular com h = 2 s e solução analítica
+Heun e Ponto Médio se sobrepõem. O RK4 apresenta a maior precisão nas duas malhas.
